@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VESTER Tech - AI na Ujenzi wa Programu</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-color: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --accent-hover: #0ea5e9;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding-bottom: 2rem;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 1rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .lang-btn {
+            background: var(--card-bg);
+            color: var(--text-color);
+            border: 1px solid var(--text-muted);
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+
+        .lang-btn:hover {
+            background: var(--text-muted);
+            color: var(--bg-color);
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 4rem 1rem;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-color);
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: var(--bg-color);
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: background-color 0.2s;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-hover);
+        }
+
+        section {
+            padding: 4rem 0;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 3rem;
+            color: var(--text-color);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        .card h3 {
+            margin-bottom: 1rem;
+            color: var(--accent);
+        }
+
+        .card p {
+            color: var(--text-muted);
+        }
+
+        .contact-box {
+            text-align: center;
+            background-color: var(--card-bg);
+            padding: 3rem 1rem;
+            border-radius: 8px;
+        }
+
+        .contact-box p {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--card-bg);
+            margin-top: 4rem;
+        }
+
+        @media (min-width: 768px) {
+            .grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            .hero h1 {
+                font-size: 3.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">VESTER Tech</div>
+        <button class="lang-btn" id="langToggle" onclick="toggleLanguage()">English</button>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1 data-sw="Tunasukuma Mipaka ya Teknolojia" data-en="Pushing the Boundaries of Technology">Tunasukuma Mipaka ya Teknolojia</h1>
+            <p data-sw="Tunatoa huduma za kisasa za AI na ujenzi wa program za kompyuta na simu zitakazoinua biashara yako." data-en="We deliver cutting-edge AI and software development services to elevate your business.">Tunatoa huduma za kisasa za AI na ujenzi wa program za kompyuta na simu zitakazoinua biashara yako.</p>
+            <a href="#contact" class="btn" data-sw="Wasiliana Nasi" data-en="Contact Us">Wasiliana Nasi</a>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services">
+            <h2 data-sw="Huduma Zetu" data-en="Our Services">Huduma Zetu</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3 data-sw="Tovuti (Websites)" data-en="Websites">Tovuti (Websites)</h3>
+                    <p data-sw="Tunatengeneza tovuti za kisasa, zenye kasi na zinazofanya vizuri kwenye vifaa vyote." data-en="We build modern, fast, and responsive websites that perform well on all devices.">Tunatengeneza tovuti za kisasa, zenye kasi na zinazofanya vizuri kwenye vifaa vyote.</p>
+                </div>
+                <div class="card">
+                    <h3 data-sw="Programu za Simu" data-en="Mobile Apps">Programu za Simu</h3>
+                    <p data-sw="Programu za Android na iOS zenye muonekano mzuri na uwezo mkubwa wa kukidhi mahitaji yako." data-en="Android and iOS apps with great UI/UX and powerful capabilities to meet your needs.">Programu za Android na iOS zenye muonekano mzuri na uwezo mkubwa wa kukidhi mahitaji yako.</p>
+                </div>
+                <div class="card">
+                    <h3 data-sw="Uendeshaji wa AI (AI Automation)" data-en="AI Automation">Uendeshaji wa AI (AI Automation)</h3>
+                    <p data-sw="Rahisisha kazi za kila siku kwa kutumia akiliunde na mifumo ya kiotomatiki inayookoa muda." data-en="Streamline daily operations using artificial intelligence and automated systems to save time.">Rahisisha kazi za kila siku kwa kutumia akiliunde na mifumo ya kiotomatiki inayookoa muda.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Us Section -->
+        <section id="why-us">
+            <h2 data-sw="Kwa Nini Utuchague?" data-en="Why Choose Us?">Kwa Nini Utuchague?</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3 data-sw="Utaalam wa Hali ya Juu" data-en="High Expertise">Utaalam wa Hali ya Juu</h3>
+                    <p data-sw="Timu yetu ina uzoefu mkubwa katika teknolojia za kisasa za AI na programu." data-en="Our team has extensive experience in modern AI and software technologies.">Timu yetu ina uzoefu mkubwa katika teknolojia za kisasa za AI na programu.</p>
+                    </div>
+                <div class="card">
+                    <h3 data-sw="Ufumbuzi wa Haraka" data-en="Fast Solutions">Ufumbuzi wa Haraka</h3>
+                    <p data-sw="Tunatoa kazi kwa wakati bila kuathiri ubora uliokusudiwa." data-en="We deliver projects on time without compromising the intended quality.">Tunatoa kazi kwa wakati bila kuathiri ubora uliokusudiwa.</p>
+                </div>
+                <div class="card">
+                    <h3 data-sw="Msaada Endelevu" data-en="Ongoing Support">Msaada Endelevu</h3>
+                    <p data-sw="Tuko nawe hata baada ya mradi kukamilika kuhakikisha kila kitu kinakaa sawa." data-en="We stay with you even after project completion to ensure everything runs smoothly.">Tuko nawe hata baada ya mradi kukamilika kuhakikisha kila kitu kinakaa sawa.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2 data-sw="Wasiliana Nasi" data-en="Get in Touch">Wasiliana Nasi</h2>
+            <div class="contact-box">
+                <p data-sw="Uko tayari kuboresha biashara yako? Bonyeza hapa chini kuongea nasi moja kwa moja kupitia WhatsApp." data-en="Ready to upgrade your business? Click below to chat with us directly via WhatsApp.">Uko tayari kuboresha biashara yako? Bonyeza hapa chini kuongea nasi moja kwa moja kupitia WhatsApp.</p>
+                <a href="https://wa.me/255000000000" class="btn" target="_blank" rel="noopener noreferrer" data-sw="Fungua WhatsApp" data-en="Open WhatsApp">Fungua WhatsApp</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> VESTER Tech. <span data-sw="Haki zote zimehifadhiwa." data-en="All rights reserved.">Haki zote zimehifadhiwa.</span></p>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        let currentLang = 'sw';
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'sw' ? 'en' : 'sw';
+            document.documentElement.setAttribute('lang', currentLang);
+            
+            // Update button text
+            const langBtn = document.getElementById('langToggle');
+            langBtn.textContent = currentLang === 'sw' ? 'English' : 'Swahili';
+
+            // Update all elements with data attributes
+            const elements = document.querySelectorAll('[data-sw]');
+            elements.forEach(el => {
+                if (currentLang === 'en') {
+                    el.textContent = el.getAttribute('data-en');
+                } else {
+                    el.textContent = el.getAttribute('data-sw');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
